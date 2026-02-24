@@ -1,1 +1,2 @@
-# una-palgprog-pratica01
+# Pratica 01
+Exercicios referentes as praticas em sala de aula.
